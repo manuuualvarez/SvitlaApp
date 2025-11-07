@@ -1,0 +1,54 @@
+{
+  "configurations" : [
+    {
+      "id" : "F3E8B7C6-5D4A-4E2B-9C1F-8A3D2E5B7C9A",
+      "name" : "Configuration 1",
+      "options" : {
+        "maximumTestExecutionTimeAllowance" : 600,
+        "maximumTestRepetitions" : 1,
+        "testExecutionOrdering" : "random",
+        "testTimeoutsEnabled" : true
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : {
+      "targets" : [
+        {
+          "containerPath" : "container:SvitlaApp.xcodeproj",
+          "identifier" : "FED59A392EBD834500E0E7A0",
+          "name" : "SvitlaApp"
+        }
+      ]
+    },
+    "maximumTestRepetitions" : 1,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:SvitlaApp.xcodeproj",
+      "identifier" : "FED59A392EBD834500E0E7A0",
+      "name" : "SvitlaApp"
+    },
+    "testExecutionOrdering" : "random"
+  },
+  "testTargets" : [
+    {
+      "enabled" : true,
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:SvitlaApp.xcodeproj",
+        "identifier" : "FED59A462EBD834600E0E7A0",
+        "name" : "SvitlaAppTests"
+      }
+    },
+    {
+      "enabled" : true,
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:SvitlaApp.xcodeproj",
+        "identifier" : "FED59A502EBD834600E0E7A0",
+        "name" : "SvitlaAppUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
+
